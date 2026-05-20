@@ -1,8 +1,7 @@
 # My Portfolio Website
+This is my Technical Theatre Portfolio
 
-Welcome to my portfolio website! This is a class project showcasing my work and skills.
-
-## 📋 Contents
+## Contents
 
 - **index.html** - Main website file with HTML structure
 - **style.css** - Styling and layout for the website
